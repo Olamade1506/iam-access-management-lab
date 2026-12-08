@@ -61,6 +61,27 @@ Future exercises will include:
 - Employee termination and access removal
 - Access review
 - Audit evidence documentation
+  
+- ## Role-Based Access Control (RBAC)
+
+RBAC is a security approach that assigns system permissions according to an employee's job role.
+
+### Practical Exercise
+
+| Employee | Job Title | Assigned Role |
+|---|---|---|
+| James | AP Specialist | Accounts Payable Specialist |
+| Sarah | AP Manager | Accounts Payable Manager |
+| Michael | HR Specialist | HR Specialist |
+
+### Key Learning
+
+Access should be assigned based on job responsibilities.
+
+Employees should not receive unnecessary permissions beyond what they need to perform their duties.
+
+This exercise demonstrates how RBAC supports the principle of least privilege.
+
 
 ## Disclaimer
 
