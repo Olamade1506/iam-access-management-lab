@@ -82,6 +82,33 @@ Employees should not receive unnecessary permissions beyond what they need to pe
 
 This exercise demonstrates how RBAC supports the principle of least privilege.
 
+## User Account Lifecycle Management (JML)
+
+The Joiner-Mover-Leaver (JML) process manages employee access throughout their employment.
+
+### 1. Joiner
+Create a new user account and assign approved permissions based on job responsibilities.
+
+### 2. Mover
+Review existing permissions, remove unnecessary access, and assign new permissions based on the employee's updated role.
+
+### 3. Leaver
+Disable or remove system access according to the approved offboarding process.
+
+### Security Principles Learned
+
+- Least Privilege
+- Role-Based Access Control (RBAC)
+- Access Provisioning
+- Access Revocation
+- User Access Reviews
+
+### Practical Learning
+
+This exercise demonstrated how employee job changes affect system permissions and why access must be reviewed throughout the employee lifecycle.
+
+All scenarios use fictional company information.
+
 
 ## Disclaimer
 
