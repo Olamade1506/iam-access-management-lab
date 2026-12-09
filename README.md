@@ -151,6 +151,59 @@ Examples include:
 
 All scenarios use fictional information for educational purposes.
 
+## 5. Segregation of Duties (SoD)
+
+### What is Segregation of Duties?
+
+Segregation of Duties (SoD) is a security control that separates important responsibilities among different employees to reduce the risk of fraud, errors, and unauthorized transactions.
+
+### Why SoD Matters
+
+When one employee has control over an entire business process, they may be able to perform unauthorized activities without independent review.
+
+SoD helps organizations:
+- Prevent fraud and unauthorized transactions.
+- Reduce errors.
+- Prevent employees from having conflicting permissions.
+- Improve internal controls and accountability.
+
+### Practical SAP / ERP Scenario
+
+Consider an Accounts Payable process involving four activities:
+
+1. Create vendors.
+2. Enter invoices.
+3. Approve invoices.
+4. Release payments.
+
+If one employee can perform all four activities, this creates a potential security risk.
+
+A better approach is to separate these responsibilities among different employees.
+
+| Employee | Responsibility |
+|---|---|
+| John | Create vendors |
+| Mary | Enter invoices |
+| Peter | Approve invoices |
+| Sarah | Release payments |
+
+### IAM Analyst Responsibilities
+
+An IAM Analyst may:
+- Review user permissions for conflicting responsibilities.
+- Identify potential SoD violations.
+- Compare user access against company security policies.
+- Coordinate with business owners to resolve access conflicts.
+- Maintain documentation and audit evidence.
+
+### Compensating Controls
+
+When duties cannot be fully separated, an organization may introduce additional safeguards, such as independent management reviews and documented approvals.
+
+### Key Learning
+
+Segregation of Duties reduces the risk of fraud, errors, and unauthorized activities by ensuring that critical business responsibilities are appropriately separated.
+
 
 ## Disclaimer
 
