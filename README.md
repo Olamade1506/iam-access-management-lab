@@ -270,6 +270,67 @@ An IAM Analyst may:
 
 Authentication verifies who a user is, while authorization determines what that user is allowed to do.
 
+## 7. Multi-Factor Authentication (MFA)
+
+### What is Multi-Factor Authentication?
+
+Multi-Factor Authentication (MFA) is a security method that requires users to provide two or more different authentication factors to verify their identity before accessing a system.
+
+MFA provides additional protection beyond usernames and passwords.
+
+### Three Authentication Factors
+
+1. Something You Know
+- Password
+- PIN
+- Security code
+
+2. Something You Have
+- Registered smartphone
+- Security key
+- Authentication token
+
+3. Something You Are
+- Fingerprint
+- Facial recognition
+- Other biometric characteristics
+
+### Why MFA Is Important
+
+MFA helps organizations:
+- Reduce unauthorized account access.
+- Protect sensitive company information.
+- Reduce the risk associated with stolen passwords.
+- Strengthen user account security.
+- Add another layer of identity verification.
+
+### Practical SAP / ERP Scenario
+
+An Accounts Payable employee needs to access a company system.
+
+1. The employee enters their username and password.
+2. The system requests additional verification through a registered device.
+3. The employee approves the legitimate login.
+4. The system completes the authentication process.
+
+If an employee receives an unexpected MFA approval request, they should deny it and report it to the IT or security team.
+
+### IAM Analyst Responsibilities
+
+An IAM Analyst may:
+- Support MFA enrollment and access issues.
+- Assist users with authentication problems.
+- Help coordinate account security procedures.
+- Review authentication-related access concerns.
+- Follow company procedures when suspicious login activity is reported.
+- Document relevant security issues and resolutions.
+
+### Key Learning
+
+MFA strengthens account security by requiring multiple authentication factors. It helps protect company systems even when a user's password has been compromised.
+
+MFA reduces security risks but does not eliminate all account compromise threats.
+
 
 ## Disclaimer
 
