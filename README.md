@@ -109,6 +109,48 @@ This exercise demonstrated how employee job changes affect system permissions an
 
 All scenarios use fictional company information.
 
+## User Access Reviews and Audit Evidence
+
+### User Access Reviews
+
+User access reviews help organizations confirm that employees have appropriate permissions based on their current job responsibilities.
+
+### Practical Scenario
+
+A fictional Finance employee transferred from HR but retained access to HR employee records.
+
+### Identified Risk
+
+The employee may have excessive or outdated permissions.
+
+### Recommended Action
+
+1. Review the employee's current job responsibilities.
+2. Confirm whether HR access is still required.
+3. Obtain appropriate approval.
+4. Request removal of unnecessary permissions.
+5. Document the completed access change.
+
+### Audit Evidence
+
+Examples include:
+
+- User access review reports.
+- Manager approval records.
+- Access change requests.
+- Evidence of completed access removal.
+
+### Key Concepts Learned
+
+- User Access Reviews
+- Access Recertification
+- Excessive Permissions
+- Audit Evidence
+- Access Controls
+- Segregation of Duties (SoD)
+
+All scenarios use fictional information for educational purposes.
+
 
 ## Disclaimer
 
