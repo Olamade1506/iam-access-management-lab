@@ -62,7 +62,7 @@ Future exercises will include:
 - Access review
 - Audit evidence documentation
 
-- ## 1. Principle of Least Privilege
+## 1. Principle of Least Privilege
 
 This is one of the most important cybersecurity principles.
 
@@ -76,7 +76,7 @@ B. Full administrator access: Too much access. It creates unnecessary security r
 
 C. Approve payments: Not authorized by his job responsibilities.
   
-- ## 2. Role-Based Access Control (RBAC)
+## 2. Role-Based Access Control (RBAC)
 
 RBAC is a security approach that assigns system permissions according to an employee's job role.
 
