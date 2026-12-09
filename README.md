@@ -218,6 +218,58 @@ When duties cannot be fully separated, an organization may introduce additional 
 
 Segregation of Duties reduces the risk of fraud, errors, and unauthorized activities by ensuring that critical business responsibilities are appropriately separated.
 
+## 6. Authentication and Authorization
+
+### What is Authentication?
+
+Authentication is the process of verifying a user's identity before allowing them to access a system.
+
+Examples include:
+- Username and password.
+- One-time verification codes.
+- Fingerprint recognition.
+- Multi-Factor Authentication (MFA).
+
+### What is Authorization?
+
+Authorization determines what an authenticated user is allowed to access or perform within a system.
+
+Examples include:
+- Viewing invoices.
+- Entering invoices.
+- Approving payments.
+- Accessing employee records.
+
+### Difference Between Authentication and Authorization
+
+| Authentication | Authorization |
+|---|---|
+| Verifies user identity. | Determines user permissions. |
+| Answers: Who are you? | Answers: What can you do? |
+| Example: Password verification. | Example: Permission to process invoices. |
+
+### Practical SAP / ERP Scenario
+
+An Accounts Payable employee logs into SAP using their username and password.
+
+1. SAP verifies the employee's identity. This is authentication.
+2. SAP checks the employee's assigned roles and permissions.
+3. SAP allows the employee to access authorized invoice functions.
+4. SAP prevents access to functions the employee is not authorized to use.
+
+### IAM Analyst Responsibilities
+
+An IAM Analyst may:
+- Support user authentication issues.
+- Review assigned user permissions.
+- Troubleshoot access problems.
+- Verify that access matches approved job responsibilities.
+- Coordinate access changes with appropriate system owners.
+
+### Key Learning
+
+Authentication verifies who a user is, while authorization determines what that user is allowed to do.
+
 
 ## Disclaimer
 
