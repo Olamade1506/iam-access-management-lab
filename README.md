@@ -61,6 +61,20 @@ Future exercises will include:
 - Employee termination and access removal
 - Access review
 - Audit evidence documentation
+
+- ## Principle of Least Privilege
+
+This is one of the most important cybersecurity principles.
+
+Principle of Least Privilege (PoLP): Give every user only the minimum access necessary to perform their job.
+
+Here's why the other options are not appropriate:
+
+A. View and process invoices: Correct. Access matches his responsibilities.
+
+B. Full administrator access: Too much access. It creates unnecessary security risk.
+
+C. Approve payments: Not authorized by his job responsibilities.
   
 - ## Role-Based Access Control (RBAC)
 
