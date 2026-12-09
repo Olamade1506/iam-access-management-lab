@@ -62,7 +62,7 @@ Future exercises will include:
 - Access review
 - Audit evidence documentation
 
-- ## Principle of Least Privilege
+- ## 1. Principle of Least Privilege
 
 This is one of the most important cybersecurity principles.
 
@@ -76,7 +76,7 @@ B. Full administrator access: Too much access. It creates unnecessary security r
 
 C. Approve payments: Not authorized by his job responsibilities.
   
-- ## Role-Based Access Control (RBAC)
+- ## 2. Role-Based Access Control (RBAC)
 
 RBAC is a security approach that assigns system permissions according to an employee's job role.
 
@@ -96,17 +96,17 @@ Employees should not receive unnecessary permissions beyond what they need to pe
 
 This exercise demonstrates how RBAC supports the principle of least privilege.
 
-## User Account Lifecycle Management (JML)
+## 3. User Account Lifecycle Management (JML)
 
 The Joiner-Mover-Leaver (JML) process manages employee access throughout their employment.
 
-### 1. Joiner
+### i. Joiner
 Create a new user account and assign approved permissions based on job responsibilities.
 
-### 2. Mover
+### ii. Mover
 Review existing permissions, remove unnecessary access, and assign new permissions based on the employee's updated role.
 
-### 3. Leaver
+### iii. Leaver
 Disable or remove system access according to the approved offboarding process.
 
 ### Security Principles Learned
@@ -123,7 +123,7 @@ This exercise demonstrated how employee job changes affect system permissions an
 
 All scenarios use fictional company information.
 
-## User Access Reviews and Audit Evidence
+## 4. User Access Reviews and Audit Evidence
 
 ### User Access Reviews
 
